@@ -36,7 +36,9 @@ void loop() {
 
 ***
 ## 2. Digitally toggle LEDs on and off using the Arduino
-[Blinking Vedio 2](https://drive.google.com/drive/folders/1HnkQvW5udwnpdylzm78570i-bei5yGFj)
+
+[Blinking Video 2](https://drive.google.com/drive/folders/1HnkQvW5udwnpdylzm78570i-bei5yGFj)
+
 ### a. Which lines do you need to modify to correspond with your button and LED pins?
 Based on the button file, I made the following modification:
 * Set ledPin as 9
@@ -158,7 +160,9 @@ Code is the same as 3a.
 ***
 
 #Part C. Writing to the LCD
+
 [LCD Video 1](https://drive.google.com/drive/folders/1HnkQvW5udwnpdylzm78570i-bei5yGFj)
+
 [LCD Video 2](https://drive.google.com/drive/folders/1HnkQvW5udwnpdylzm78570i-bei5yGFj)
 
 ### a. What voltage level do you need to power your display? b. What voltage level do you need to power the display backlight?
@@ -236,5 +240,49 @@ void loop() {
 
 ***
 # Lab 4: Part D. Timer
-## Make a short video showing how your timer works, and what happens when time is up!
 
+## Make a short video showing how your timer works, and what happens when time is up!
+```
+const int rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2;
+LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
+int sensorPin = A0;
+int ledPin = 9; 
+int startT = 0;
+bool timing = false;
+void setup() {
+  // set up the LCD's number of columns and rows:
+    lcd.begin(16, 2);
+  pinMode(ledPin, OUTPUT);
+  lcd.begin(16, 2);
+  // Print a message to the LCD.
+  lcd.print("Press to Begin");
+}
+
+void loop() {
+  int dur = millis()-startT;
+
+  int outputValue = analogRead(sensorPin);
+  if (outputValue >= 50 && outputValue < 1031) {
+      timing=true;
+      startT = millis(); 
+      lcd.setCursor(0, 1);
+      lcd.print("               ");  
+      }
+    
+  if(timing){
+      digitalWrite(ledPin, LOW);    
+      if(dur<10000 && dur>=0){
+      
+        lcd.setCursor(0, 1);    
+        lcd.print(10-dur/ 1000);
+        lcd.print(" ");
+        }else{
+          lcd.setCursor(0, 1);
+          lcd.print("Times Up!");       
+          timing = false;                  
+        }
+    }else {
+        digitalWrite(ledPin, HIGH);
+    }
+}
+```
