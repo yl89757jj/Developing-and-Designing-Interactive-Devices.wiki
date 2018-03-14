@@ -154,8 +154,79 @@ Code is the same as 3a.
 
 #Part C. Writing to the LCD
 ### a. What voltage level do you need to power your display? b. What voltage level do you need to power the display backlight?
+display： 5V
+backlight：3V
 
 ### b. What was one mistake you made when wiring up the display? How did you fix it?
+The values were continually printed out in whole screen
+-Add "lcd.clear();" in for loop before print out new value.
+
 ### c. What line of code do you need to change to make it flash your name instead of "Hello World"? 
+“lcd.print("hello, Lu!")”
+
 ### d. Include a copy of your Lowly Multimeter code in your lab write-up.
+```
+const int rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2;
+LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
+int sensorPin = A0;
+void setup() {
+  // set up the LCD's number of columns and rows:
+  lcd.begin(16, 2);
+  // Print a message to the LCD.
+  lcd.print("0");
+}
+
+void loop() {
+  int outputValue = analogRead(sensorPin);
+
+  if (outputValue >= 10 && outputValue < 1031) {
+    lcd.setCursor(0, 0);
+    lcd.print(outputValue);
+  }else{
+    lcd.setCursor(0, 0);
+    lcd.print(0);
+  }
+}
+```
+
+
 ### e. Include a copy of your FSR thumb wrestling code in your lab write-up.
+```
+const int rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2;
+LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
+int sensorPinL = A0;
+int sensorPinR = A1;
+void setup() {
+  // set up the LCD's number of columns and rows:
+  lcd.begin(16, 2);
+  // Print a message to the LCD.
+  lcd.print("Begin");
+}
+
+void loop() {
+  int outputValue1 = analogRead(sensorPinL);
+  int outputValue2 = analogRead(sensorPinR);
+
+  if (outputValue1 >= 10 && outputValue1 < 1031) {
+    lcd.setCursor(0, 0);
+    lcd.print(outputValue1);
+  }else{
+    lcd.setCursor(0, 0);
+    lcd.print(0);
+  }
+
+    if (outputValue2 >= 10 && outputValue2 < 1031) {
+    lcd.setCursor(0, 1);
+    lcd.print(outputValue2);
+  }else{
+    lcd.setCursor(0, 1);
+    lcd.print(0);
+  }
+}
+```
+
+
+***
+# Lab 4: Part D. Timer
+## Make a short video showing how your timer works, and what happens when time is up!
+
