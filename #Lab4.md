@@ -242,6 +242,11 @@ void loop() {
 # Lab 4: Part D. Timer
 
 ## Make a short video showing how your timer works, and what happens when time is up!
+[Timer](https://drive.google.com/drive/folders/1HnkQvW5udwnpdylzm78570i-bei5yGFj)
+This timer allows you to reset the count down anytime even when it already began. 
+When it is counting down, the number of left seconds or "Time is Up" will show on the LCD. 
+The LED light will be also turned on to indicate that the time is up.
+
 ```
 const int rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2;
 LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
