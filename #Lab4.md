@@ -243,7 +243,7 @@ void loop() {
 
 ## Make a short video showing how your timer works, and what happens when time is up!
 [Timer](https://drive.google.com/drive/folders/1HnkQvW5udwnpdylzm78570i-bei5yGFj)
-This timer allows you to reset the count down anytime even when it already began. 
+This timer allows you to reset or begin the timer anytime by push the pressure sensor,even when it already began. 
 When it is counting down, the number of left seconds or "Time is Up" will show on the LCD. 
 The LED light will be also turned on to indicate that the time is up.
 
