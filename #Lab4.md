@@ -4,6 +4,7 @@ _Luna Yang: ly354_
 
 
 ## 1. Blinking LEDs with Arduino
+[Blinking Vedio 1](https://drive.google.com/drive/folders/1HnkQvW5udwnpdylzm78570i-bei5yGFj)
 ### a. What line(s) of code do you need to change to make the LED blink (like, at all)? 
 Based on the Blink file, I made the following modification:
 * Set ledPin as 9
@@ -35,6 +36,7 @@ void loop() {
 
 ***
 ## 2. Digitally toggle LEDs on and off using the Arduino
+[Blinking Vedio 2](https://drive.google.com/drive/folders/1HnkQvW5udwnpdylzm78570i-bei5yGFj)
 ### a. Which lines do you need to modify to correspond with your button and LED pins?
 Based on the button file, I made the following modification:
 * Set ledPin as 9
@@ -77,6 +79,7 @@ void loop() {
 ***
 
 ## 3. Fading LEDs on and off using Arduino
+[Fading Video 1](https://drive.google.com/drive/folders/1HnkQvW5udwnpdylzm78570i-bei5yGFj)
 ### a. Which line(s) of code do you need to modify to correspond with your LED pin?
 Nothing need to be changed.
 
@@ -115,6 +118,7 @@ So in order to fade in linearly, we could set a relatively big fadeValue at the 
 
 # Lab 4: Part B. Advanced Inputs
 ## 1. Potentiometer
+[Potentiometer Vedio](https://drive.google.com/drive/folders/1HnkQvW5udwnpdylzm78570i-bei5yGFj)
 ### a. Post a copy of your new code in your lab write-up.
 ```
 int sensorPin = A0;    // select the input pin for the potentiometer
@@ -138,6 +142,7 @@ void loop() {
 ***
 
 ## 2. Force Sensitive Sensor
+[Force Sensor Vedio](https://drive.google.com/drive/folders/1HnkQvW5udwnpdylzm78570i-bei5yGFj)
 ### a. What resistance values do you see from your force sensor?
 Theoretically 0~1031 ohm. In practice, the maximum value would be smaller.
 
@@ -153,6 +158,9 @@ Code is the same as 3a.
 ***
 
 #Part C. Writing to the LCD
+[LCD Video 1](https://drive.google.com/drive/folders/1HnkQvW5udwnpdylzm78570i-bei5yGFj)
+[LCD Video 2](https://drive.google.com/drive/folders/1HnkQvW5udwnpdylzm78570i-bei5yGFj)
+
 ### a. What voltage level do you need to power your display? b. What voltage level do you need to power the display backlight?
 display： 5V
 backlight：3V
