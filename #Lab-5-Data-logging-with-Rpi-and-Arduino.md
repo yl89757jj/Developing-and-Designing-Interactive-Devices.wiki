@@ -7,12 +7,13 @@
 # Part B. Voltage Varying Sensors
 ## 1. IR Distance Sensor
 ### a. Describe the voltage change over the sensing range of the sensor. A sketch of voltage vs. distance would work also. Does it match up with what you expect from the data sheet?
-Please see the graph below. 
-![X:distance     Y: output](https://drive.google.com/drive/u/0/my-drive)
-It not totally match the data sheet. There are two peeks 
+Please see the graph below. The X axis is the time, and I tried to keep the distance increasing in a fixed rate. There might be some error。
+![X:time     Y: output](https://github.com/yl89757jj/Developing-and-Designing-Interactive-Devices/blob/master/Screen%20Shot%202018-03-15%20at%202.02.19%20PM.png?raw=true)
+It not totally match the data sheet. As the distance increase, there appear two peeks. A small one at a near distance and a big one which just matches the data sheet.
 
 ## 2. Accelerometer
 ### a. Include your accelerometer read-out code in your write-up.
+
 
 # Part C. Count/Time-Based Sensors
 ## 1. Rotary Encoder
