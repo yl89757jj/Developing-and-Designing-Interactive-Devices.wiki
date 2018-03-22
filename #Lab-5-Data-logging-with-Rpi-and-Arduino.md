@@ -13,7 +13,58 @@ It not totally match the data sheet. As the distance increase, there appear two 
 
 ## 2. Accelerometer
 ### a. Include your accelerometer read-out code in your write-up.
+```
+#include <LiquidCrystal.h>
+#include <Time.h>
+#include <pitches.h>
 
+const int rs = 12, en = 11, d4 = 5, d5 = 4, d6 = 3, d7 = 2;
+LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
+
+
+#define ENC_A 9 //these need to be digital input pins 
+#define ENC_B 10
+
+int sensorPin = A0;
+int ledPin = 13; 
+int sensorValue = 0;
+const int groundpin = 18;             // analog input pin 4 -- ground
+const int powerpin = 19;              // analog input pin 5 -- voltage
+const int xpin = A3;                  // x-axis of the accelerometer
+const int ypin = A2;                  // y-axis
+const int zpin = A1;                  // z-axis (only on 3-axis models)
+
+
+
+void setup() {
+  pinMode(groundpin, OUTPUT);
+  pinMode(powerpin, OUTPUT);
+  digitalWrite(groundpin, LOW);
+  digitalWrite(powerpin, HIGH);  
+  Serial.begin (9600); 
+  Serial.println("Hold!!!!"); 
+  lcd.begin(16, 2); 
+}
+
+
+void loop() {
+  // delay before next reading:
+  delay(100);
+	lcd.noDisplay();
+	lcd.clear();
+	lcd.setCursor(0,0);
+	delay(100);
+	lcd.display();
+	lcd.print(analogRead(xpin));
+	lcd.print("\t");
+	lcd.print(analogRead(ypin));
+	lcd.print("\t");
+	lcd.print(analogRead(zpin));
+	lcd.println();
+	delay(100);	
+
+}
+```
 
 # Part C. Count/Time-Based Sensors
 ## 1. Rotary Encoder
