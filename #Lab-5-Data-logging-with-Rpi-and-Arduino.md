@@ -73,6 +73,7 @@ Faster I rotate the encode, the less logged data is.
 # Part D. Logging values to the EEPROM and reading them back
 ## 1. Design your logger
 ### a. Turn in a copy of your final state diagram.
+![Time to Flight Sensor +  Light Sensor = Pet Camera](https://wx4.sinaimg.cn/mw690/7094e76dgy1fpm9xbt6eij215d0qoq6p.jpg)
 
 ## 2. Reading and writing values to the Arduino EEPROM
 ### a. How many byte-sized data samples can you store on the Atmega328? 
