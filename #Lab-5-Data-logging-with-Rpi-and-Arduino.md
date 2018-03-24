@@ -42,8 +42,8 @@ void setup() {
   digitalWrite(groundpin, LOW);
   digitalWrite(powerpin, HIGH);  
   Serial.begin (9600); 
-  Serial.println("Hold!!!!"); 
-  lcd.begin(16, 2); 
+  Serial.println("Start"); 
+  lcd.begin(16, 2);   
 }
 
 
@@ -64,16 +64,18 @@ void loop() {
 	delay(100);	
 
 }
-```
 
+```
 # Part C. Count/Time-Based Sensors
 ## 1. Rotary Encoder
+Faster I rotate the encode, the less logged data is.
 
 # Part D. Logging values to the EEPROM and reading them back
 ## 1. Design your logger
 ### a. Turn in a copy of your final state diagram.
-![Time to Flight Sensor + Light Sensor = Pet Selfie camera](https://wx4.sinaimg.cn/mw690/7094e76dgy1fpm9xbt6eij215d0qoq6p.jpg)
-
 
 ## 2. Reading and writing values to the Arduino EEPROM
-### a. How many byte-sized data samples can you store on the Atmega328? b. How would you get your analog data from the ADC to be byte-sized?
+### a. How many byte-sized data samples can you store on the Atmega328? 
+1024 bit
+### b. How would you get your analog data from the ADC to be byte-sized?
+Devided by 4
