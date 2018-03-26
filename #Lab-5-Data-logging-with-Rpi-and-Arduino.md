@@ -80,3 +80,6 @@ Faster I rotate the encode, the less logged data is.
 1024 bit
 ### b. How would you get your analog data from the ADC to be byte-sized?
 Devided by 4
+
+## 3. Reading and writing values to the Raspberry Pi
+## 4. Create your data logger!
