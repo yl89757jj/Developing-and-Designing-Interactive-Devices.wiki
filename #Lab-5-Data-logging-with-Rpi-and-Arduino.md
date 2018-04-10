@@ -68,7 +68,7 @@ void loop() {
 ```
 # Part C. Count/Time-Based Sensors
 ## 1. Rotary Encoder
-Faster I rotate the encode, the less logged data is.
+Faster I rotate the encode, the smaller the logged data (volt) is.
 
 # Part D. Logging values to the EEPROM and reading them back
 ## 1. Design your logger
