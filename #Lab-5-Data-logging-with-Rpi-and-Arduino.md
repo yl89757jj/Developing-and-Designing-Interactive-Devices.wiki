@@ -83,3 +83,5 @@ Devided by 4
 
 ## 3. Reading and writing values to the Raspberry Pi
 ## 4. Create your data logger!
+
+[Light Data Logger for PetCam (Video)](https://drive.google.com/drive/folders/1HnkQvW5udwnpdylzm78570i-bei5yGFj?usp=sharing)
