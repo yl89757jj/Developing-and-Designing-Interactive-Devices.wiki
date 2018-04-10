@@ -82,6 +82,8 @@ Faster I rotate the encode, the less logged data is.
 Devided by 4
 
 ## 3. Reading and writing values to the Raspberry Pi
+![Data Logged ](https://drive.google.com/file/d/15EL0-1IVkcBhNklcZTU8meVbpFlu2Jf6/view?usp=sharing)
 ## 4. Create your data logger!
+![Light Condition](https://drive.google.com/file/d/138LAkbyD8sgZqp0Gu-WKVXp9QB9Lngau/view?usp=sharing)
 
-[Light Data Logger for PetCam (Video)](https://drive.google.com/drive/folders/1HnkQvW5udwnpdylzm78570i-bei5yGFj?usp=sharing)
+[Light Data Logger for PetCam (Video)](https://drive.google.com/file/d/1USvzKxjpAfsyjv4GzRm03FveAta-tNmm/view?usp=sharing)
