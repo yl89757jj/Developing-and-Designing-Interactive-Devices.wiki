@@ -6,8 +6,8 @@
 
 
 # Verplank Diagram
+![](https://github.com/yl89757jj/Developing-and-Designing-Interactive-Devices/blob/master/new%20doc%202018-05-08%2017.09.08_1.jpg?raw=true)
 
-# Prototype
 
 # State Diagrams
 ![](https://github.com/yl89757jj/Developing-and-Designing-Interactive-Devices/blob/master/IMG_1232.PNG?raw=true)
