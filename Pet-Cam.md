@@ -6,7 +6,9 @@
 
 
 # Verplank Diagram
-# Paper Prototype
+
+# Prototype
+
 # State Diagrams
 ![](https://github.com/yl89757jj/Developing-and-Designing-Interactive-Devices/blob/master/IMG_1232.PNG?raw=true)
 
