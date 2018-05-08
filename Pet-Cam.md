@@ -1,7 +1,11 @@
 # Design 
+   When cat steps on the pressure sensor, timer begins to count down 3s and light sensor detect the light condition. At the same time, speaker plays sounds to attract cat’s attention. If the light is good and cat is facing to the camera, camera will take picture for it. 
+
+
 # Verplank Diagram
 # Paper Prototype
 # State Diagrams
+
 # Project Code
 ## Arduino
 ```#include "pitches.h"
