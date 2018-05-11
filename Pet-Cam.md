@@ -150,21 +150,13 @@ void loop(){
         Serial.println("trigger2");
       }
     }
-
-//sound + distance
-//    VL53L0X_RangingMeasurementData_t measure;    
-//    Serial.print("Reading a measurement... ");
-//    lox.rangingTest(&measure, false); // pass in 'true' to get debug data printout!
-//    if (measure.RangeStatus != 4) {  // phase failures have incorrect data
-//      Serial.print("Distance (mm): "); Serial.println(measure.RangeMilliMeter-40);
-//    } else {
-//      playSound();
-//      noTone(8);
-//    }  
+ 
   }
   //end loop()
 }
-  
+```  
+## pitch.h for arduino
+[Set-Up pitch.h file for speaker](https://www.arduino.cc/en/Tutorial/toneMelody)
 
 
 
@@ -472,5 +464,7 @@ socket.on('server-msg', function(msg) {
     </body>
 </html>
 ```
+
+
 # Demo
 [Vedio](https://drive.google.com/file/d/143WQ7I_39V3Xy40VJnqO70TrYDPFVdsX/view?usp=sharing)
