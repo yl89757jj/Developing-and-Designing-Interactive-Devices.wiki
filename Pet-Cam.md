@@ -12,6 +12,9 @@
 # State Diagrams
 ![](https://github.com/yl89757jj/Developing-and-Designing-Interactive-Devices/blob/master/IMG_1232.PNG?raw=true)
 
+# Lasercut File
+[CAT](https://github.com/yl89757jj/Developing-and-Designing-Interactive-Devices/blob/master/Cat.svg)
+[BOTTOM](https://github.com/yl89757jj/Developing-and-Designing-Interactive-Devices/blob/master/CameraButtonStand.svg)
 
 # Project Code
 ## Arduino
