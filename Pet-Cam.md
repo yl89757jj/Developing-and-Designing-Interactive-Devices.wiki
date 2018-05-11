@@ -85,20 +85,6 @@ void setup() {
   triggerOn = false;
   count=0;
 
-// distance
-//  // wait until serial port opens for native USB devices
-//  while (! Serial) {
-//    delay(1);
-//  }
-//  
-////  Serial.println("Adafruit VL53L0X test");
-//  if (!lox.begin()) {
-////    Serial.println(F("Failed to boot VL53L0X"));
-//    while(1);
-//  }
-//  // power 
-////  Serial.println(F("VL53L0X API Simple Ranging example\n\n")); 
-
 }
 
 
@@ -154,12 +140,6 @@ void loop(){
   }
   //end loop()
 }
-```  
-## pitch.h for arduino
-[Set-Up pitch.h file for speaker](https://www.arduino.cc/en/Tutorial/toneMelody)
-
-
-
 
 //RGB LED`
 void ledLoop() {
@@ -209,19 +189,11 @@ void playSound(){
     noTone(8);
   }
 }
-//
-//void distance(){
-//  VL53L0X_RangingMeasurementData_t measure;    
-//  Serial.print("Reading a measurement... ");
-//  lox.rangingTest(&measure, false); // pass in 'true' to get debug data printout!
-//  if (measure.RangeStatus != 4) {  // phase failures have incorrect data
-//    Serial.print("Distance (mm): "); Serial.println(measure.RangeMilliMeter-40);
-//  } else {
-//    playSound();
-//  }    
-//  delay(100);
-//}
 ```
+
+## pitch.h for arduino
+[Set-Up pitch.h file for speaker](https://www.arduino.cc/en/Tutorial/toneMelody)
+
 
 ## Server
 ```/*
