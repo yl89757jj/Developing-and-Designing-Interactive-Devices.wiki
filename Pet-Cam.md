@@ -16,6 +16,9 @@
 [CAT](https://github.com/yl89757jj/Developing-and-Designing-Interactive-Devices/blob/master/Cat.svg)
 [BOTTOM](https://github.com/yl89757jj/Developing-and-Designing-Interactive-Devices/blob/master/CameraButtonStand.svg)
 
+# Circuit
+![](https://github.com/yl89757jj/Developing-and-Designing-Interactive-Devices/blob/master/circuit.jpg?raw=true)
+
 # Project Code
 ## Arduino
 ```#include "pitches.h"
